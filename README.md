@@ -18,6 +18,10 @@
 
 </div>
 
+[![CPU correctness CI](https://github.com/WonderfulClaire/BLM-Multimodal-Audit/actions/workflows/tests.yml/badge.svg)](https://github.com/WonderfulClaire/BLM-Multimodal-Audit/actions/workflows/tests.yml)
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776ab?logo=python&logoColor=white)](.github/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-00b7c7.svg)](LICENSE)
+
 | ① 数据生产 | ② 视觉表征 | ③ 策略学习 |
 | :--- | :--- | :--- |
 | 细粒度标注、区域定位、经审核的难负例 | 动态分辨率、窗口注意力、多卡对比学习 | 结构化生成、GRPO、独立评测与错例回流 |
