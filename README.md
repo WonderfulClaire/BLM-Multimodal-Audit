@@ -7,6 +7,10 @@
 <p>Image &amp; Video · Visual Pretraining · GRPO · Data Flywheel</p>
 
 <p>
+  <strong>简体中文</strong> &nbsp;·&nbsp; <a href="README_EN.md">English</a>
+</p>
+
+<p>
   <a href="#快速运行">Quickstart</a> &nbsp;·&nbsp;
   <a href="#核心能力">Methods</a> &nbsp;·&nbsp;
   <a href="#实验与验证">Experiments</a> &nbsp;·&nbsp;
