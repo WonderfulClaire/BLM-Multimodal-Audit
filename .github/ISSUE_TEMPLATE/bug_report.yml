@@ -1,0 +1,26 @@
+name: Bug Report
+description: Report a bug, broken command, or numerical discrepancy
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug or discrepancy.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Command run
+        2. Expected output
+        3. Actual output
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "OS, Python/Go version, commit SHA"
