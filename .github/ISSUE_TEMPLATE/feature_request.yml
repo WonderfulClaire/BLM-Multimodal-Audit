@@ -1,0 +1,18 @@
+name: Feature / Experiment Proposal
+description: Suggest an improvement, experiment, or documentation addition
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation & goal
+      description: What problem does this solve or what question does it verify?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed design / verification plan
+      description: How will we verify correctness or measure improvement?
+    validations:
+      required: true
